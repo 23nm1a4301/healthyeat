@@ -1,0 +1,6 @@
+{
+  "name": "HealthyEats Website",
+  "description": "Premium nutrition meal planning, consultations, and corporate wellness engineered by clinical dietitians.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
